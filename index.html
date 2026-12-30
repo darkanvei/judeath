@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#050509">
+  <meta name="description" content="JUDEATH — an interactive journey through a quiet, infinite universe.">
+  <title>JUDEATH — Beyond the Known</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600&family=DM+Mono:wght@300;400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="universe" aria-label="Interactive three-dimensional star field"></canvas>
+  <div class="grain"></div>
+  <div class="vignette"></div>
+
+  <header class="topbar">
+    <a class="wordmark" href="#" aria-label="JUDEATH home">JUDEATH<span>®</span></a>
+    <div class="top-meta"><span class="status-dot"></span> LIVE UNIVERSE <span class="meta-divider">/</span> 001</div>
+    <button id="soundToggle" class="sound-toggle" type="button" aria-pressed="false"><span class="sound-bars">▂▅▃</span> SOUND OFF</button>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <p class="eyebrow"><span>AN ATLAS OF THE UNSEEN</span><i></i><span>EST. IN THE DARK</span></p>
+      <h1>Beyond the<br><em>known.</em></h1>
+      <p class="intro">A small window into an immeasurable universe.<br>Move through the silence. Find your own orbit.</p>
+      <div class="hero-actions">
+        <button id="exploreBtn" class="primary-btn" type="button">ENTER THE UNIVERSE <span>↗</span></button>
+        <button id="pauseBtn" class="text-btn" type="button">PAUSE MOTION</button>
+      </div>
+    </section>
+
+    <aside class="planet-card" id="planetCard">
+      <div class="card-kicker">OBJECT / <span id="objectNumber">01</span></div>
+      <div class="card-title" id="objectName">VESPER</div>
+      <p id="objectDescription">A quiet world suspended in the outer dark.</p>
+      <div class="card-rule"></div>
+      <div class="card-data"><span>CLASS</span><b id="objectClass">TERRESTRIAL</b></div>
+      <div class="card-data"><span>SECTOR</span><b id="objectSector">E-09 / VEIL</b></div>
+      <button id="nextObject" class="next-object" type="button">NEXT DISCOVERY <span>→</span></button>
+    </aside>
+
+    <div class="side-note">DRAG TO ROTATE <span>·</span> SCROLL TO TRAVEL</div>
+    <div class="coordinates"><span id="coordX">00.000</span>° N &nbsp; <span id="coordY">00.000</span>° E</div>
+
+    <section class="bottom-strip">
+      <div class="scroll-cue"><span class="scroll-line"></span> SCROLL TO DESCEND</div>
+      <div class="universe-index"><span>THE VOID IS NOT EMPTY</span><b>01 — 04</b></div>
+    </section>
+  </main>
+
+  <div class="loader" id="loader">
+    <div class="loader-mark">J<span>.</span></div>
+    <div class="loader-track"><i></i></div>
+    <p>ALIGNING THE STARS</p>
+  </div>
+
+  <div class="hint" id="hint">DRAG ANYWHERE TO EXPLORE</div>
+  <script type="module" src="main.js"></script>
+</body>
+</html>
